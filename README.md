@@ -58,3 +58,11 @@ Strategy PDFs ──► RAG (ChromaDB) ──┘
 ## Part of
 
 [Agentic AI Architecture — Johns Hopkins University](https://github.com/kayvonsalari)
+
+## How to run
+
+The code is in `DualLLens_Analytics.ipynb`.
+
+- The notebook was written for Google Colab (it installs its own packages in the first cells); open it there or in Jupyter and run the cells top to bottom.
+- Copy `config.example.json` to `config.json` next to the notebook and fill in your own keys. `config.json` is git-ignored. It needs an OpenAI-compatible API key and base URL.
+- `Companies-AI-Initiatives.zip` is not included: it was a set of five PDFs on the AI initiatives of Amazon, Google, IBM, Microsoft and Nvidia, and it came from the JHU course material. The notebook expects it at `/content/Companies-AI-Initiatives.zip`.
